@@ -31,7 +31,7 @@ Severity follows a qualitative scale (likelihood and impact in a typical project
 | F14 | XML parsed with the standard library | Low | `defusedxml`; entity expansion refused (unit test) |
 | F15 | Login time revealed whether a user name exists | Low | Password check against a dummy hash for unknown users |
 | F16 | Rate limits for logins and invalid link tokens kept in process memory, per worker | Low | Accepted; documented. Use the reverse proxy's rate limiting for internet-facing instances |
-| F17 | Unpinned dependencies; no security scanning in CI | Low | `bandit`, `pip-audit` and `reuse lint` in CI; Dependabot for Python, Docker and Actions |
+| F17 | Unpinned dependencies; no security scanning in CI | Low | `bandit`, `pip-audit` and `reuse lint` in CI |
 | F18 | Minimum password length 8 | Low | 12 by default (`DATAHUB_MIN_PASSWORD_LENGTH`) |
 | F19 | Cross-site request forgery prevented only by `SameSite=Lax` cookies | Low | Additional same-origin check on all state-changing requests |
 

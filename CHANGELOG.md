@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Removed the Dependabot configuration; dependency updates are made manually, and CI keeps checking dependencies for known vulnerabilities with pip-audit
+
 ## 1.0.0 (2026-10-19)
 
 First public release.

@@ -44,4 +44,4 @@ DataHub communicates with these services only over network protocols and does no
 | defusedxml | PSF-2.0 |
 | PyYAML | MIT |
 
-Versions are resolved at build time; Dependabot (`.github/dependabot.yml`) proposes updates weekly and CI checks them with pip-audit.
+Versions are resolved at build time, and CI checks them for known vulnerabilities with pip-audit on every push.

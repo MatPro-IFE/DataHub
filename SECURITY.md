@@ -22,7 +22,7 @@ Please report vulnerabilities privately through GitHub: open the **Security** ta
 | Internal services | ml-api, Neo4j and the optional PostgREST/Studio bind to loopback; the ml-api additionally requires a shared token (`ML_API_TOKEN`) from every caller |
 | Containers | Dashboard and ml-api run as uid 10001 on a read-only root file system with all capabilities dropped and `no-new-privileges` |
 | Uploaded files | Path traversal refused; per-upload size and file-count limits; XML parsed with `defusedxml`; XDMF data paths confined to the dataset; derived data stored without `pickle` |
-| Supply chain | No third-party assets loaded at run time; `bandit`, `pip-audit` and `reuse lint` in CI; Dependabot updates |
+| Supply chain | No third-party assets loaded at run time; `bandit`, `pip-audit` and `reuse lint` in CI |
 
 ## Hardening checklist for a new instance
 
